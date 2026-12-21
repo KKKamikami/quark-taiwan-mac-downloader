@@ -107,7 +107,7 @@ HTML_PAGE = f"""<!DOCTYPE html>
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>macOS 跨海高速斷點續傳下載器</title>
+<title>夸克網盤・台灣跨海高速斷點續傳下載器（macOS）</title>
 <style>
   :root {{
     --bg:#0b1120; --card:#131c31; --panel:#0f172a; --border:#26334d;
@@ -163,16 +163,16 @@ HTML_PAGE = f"""<!DOCTYPE html>
 <body>
 <div class="wrap">
   <h1>
-    macOS 跨海高速斷點續傳下載器
-    <span class="badge">標準 HTTP/HTTPS · 健康 CDN 節點探測 · 8 執行緒續傳 · 零外部依賴</span>
+    夸克網盤・台灣跨海高速斷點續傳下載器（macOS）
+    <span class="badge">純標準 HTTP/HTTPS 直連 · 健康 CDN 節點探測 · 8 執行緒續傳 · 零外部依賴</span>
   </h1>
 
   <div class="card">
     <h2>
-      <span>貼上標準 HTTP / HTTPS 下載網址（支援多行批次佇列）</span>
+      <span>貼上標準 HTTP / HTTPS 直連檔案網址（支援夸克已授權直連與多行批次）</span>
       <button class="btn-ghost" style="padding:6px 12px; font-size:12.5px;" onclick="openDownloads()">在 Finder 開啟下載資料夾</button>
     </h2>
-    <textarea id="urlBox" rows="4" placeholder="每行貼上一個 http:// 或 https:// 直連網址，例如 GitHub Release、ISO 映像檔、模型檔或壓縮檔..."></textarea>
+    <textarea id="urlBox" rows="4" placeholder="每行貼上一個標準 http:// 或 https:// 直接檔案連結（例如瀏覽器下載管理員複製的直連網址、GitHub Release、ISO 映像檔或大型壓縮檔；不支援需登入的分享網頁）..."></textarea>
 
     <details>
       <summary>進階選填：自訂標準 HTTP Headers（例如 Referer）</summary>
