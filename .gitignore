@@ -1,0 +1,9 @@
+downloads/
+__pycache__/
+*.pyc
+*.log
+*.pid
+*.aria2
+*.dlmeta
+.DS_Store
+dist/
